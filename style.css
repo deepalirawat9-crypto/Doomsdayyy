@@ -1,4 +1,3 @@
-/* Whole page */
 body {
   font-family: Verdana, sans-serif;
   background-color: #050a07;
@@ -7,62 +6,46 @@ body {
   margin: 0;
   padding: 20px;
 }
-
-/* Menu at the top */
 .menu {
   border-bottom: 3px solid #d4af37;
   padding-bottom: 15px;
 }
-
 a {
   color: #5dff8f;
   margin: 0 10px;
 }
-
-/* Headings */
 h1 {
   color: #5dff8f;
   letter-spacing: 4px;
 }
-
 h3 {
   color: #d4af37;
 }
-
-/* Box that holds the cards */
 .cards {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 20px;
 }
-
-/* One card */
 .card {
   width: 240px;
   padding: 15px;
   background-color: #0f2016;
   border-left: 5px solid #5dff8f;
 }
-
 .card:hover {
   border-left-color: #d4af37;
 }
-
-/* Empty space for a picture */
 .image {
   height: 150px;
   line-height: 150px;
   border: 2px dashed #3f6b4c;
   color: #8fb89a;
 }
-
 .big {
   height: 300px;
   line-height: 300px;
 }
-
-/* Buttons */
 .button {
   display: inline-block;
   margin: 8px;
@@ -71,7 +54,6 @@ h3 {
   color: #d4af37;
   text-decoration: none;
 }
-
 .note {
   margin-top: 40px;
   color: gray;
