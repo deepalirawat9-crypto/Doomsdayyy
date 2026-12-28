@@ -1,60 +1,49 @@
+
 body {
-  font-family: Verdana, sans-serif;
-  background-color: #050a07;
+  background: #050806;
   color: white;
+  font-family: "Kranky", cursive;
   text-align: center;
-  margin: 0;
-  padding: 20px;
 }
-.menu {
-  border-bottom: 3px solid #d4af37;
-  padding-bottom: 15px;
-}
+ 
 a {
-  color: #5dff8f;
-  margin: 0 10px;
+  color: #2ecc71;
+  margin: 10px;
 }
-h1 {
-  color: #5dff8f;
-  letter-spacing: 4px;
+h1, h3 {
+  color: #2ecc71;
 }
-h3 {
-  color: #d4af37;
-}
+
 .cards {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 20px;
 }
+ 
 .card {
-  width: 240px;
-  padding: 15px;
-  background-color: #0f2016;
-  border-left: 5px solid #5dff8f;
+  width: 300px;
+  border: 2px solid #2ecc71;
+  border-radius: 10px;
 }
-.card:hover {
-  border-left-color: #d4af37;
+ 
+.image img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
 }
-.image {
-  height: 150px;
-  line-height: 150px;
-  border: 2px dashed #3f6b4c;
-  color: #8fb89a;
+ 
+.big img {
+  max-width: 800px;
+  height: auto;
+  box-shadow: 0 0 100px #9dff00;   
 }
-.big {
-  height: 300px;
-  line-height: 300px;
+.card {
+  box-shadow: 0 0 100px #9dff00;   
 }
-.button {
-  display: inline-block;
-  margin: 8px;
-  padding: 10px 20px;
-  border: 2px solid #d4af37;
-  color: #d4af37;
-  text-decoration: none;
+h1 {
+  text-shadow: 0 0 15px #00ff6a;  
 }
-.note {
-  margin-top: 40px;
-  color: gray;
+.image img {
+  object-position: top; 
 }
